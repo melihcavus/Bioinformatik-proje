@@ -1,0 +1,10 @@
+README.md
+setup.py
+MelihMSA/__init__.py
+MelihMSA/fft_alignment.py
+MelihMSA/utils.py
+MelihMSA.egg-info/PKG-INFO
+MelihMSA.egg-info/SOURCES.txt
+MelihMSA.egg-info/dependency_links.txt
+MelihMSA.egg-info/requires.txt
+MelihMSA.egg-info/top_level.txt

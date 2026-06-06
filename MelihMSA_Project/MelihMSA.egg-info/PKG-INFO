@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: MelihMSA
+Version: 0.1.0
+Summary: MAFFT algoritması tabanlı Çoklu Dizi Hizalaması kütüphanesi.
+Author: Melih
+Author-email: melihcavusss@email.com
+Requires-Dist: numpy
+Dynamic: author
+Dynamic: author-email
+Dynamic: requires-dist
+Dynamic: summary
